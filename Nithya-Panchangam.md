@@ -38,6 +38,8 @@ For more details, refer [5 elements of Panchangam](https://en.wikipedia.org/wiki
 
 ### 2.1) Panchangam
 
+![A sample view of Panchangam Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/Panchangam_screenshot.png)
+
 **Dhina Vishesham** - Indicates the event (or) festival (or) function for a given calendar day.
 
 **Samvatsaram** - Represents a "year" in Vedic literature.
@@ -106,6 +108,8 @@ Note: A more detailed Horai tabular view can be seen when this row is clicked.
 
 ### 2.2) Sankalpam
 
+![A sample view of Sankalpam Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/sankalpam_screenshot.png)
+
 Every act needs to start with a intent, resolve and good will. This is nicely reflected in Vedic scriptures in the form of a "Sankalpam". For more details, refer [Sankalpam meaning](https://en.wikipedia.org/wiki/Sankalpa)
 
 In the "Sankalpam" tab, "Nithya Panchangam" App highlights in "RED" color, the selected date's panchangam information, in the 2nd paragraph of the "Sankalpam" section.
@@ -123,6 +127,8 @@ For all pithru karyams or any other not so auspicious activities etc, "Shratha" 
 Note: This can be changed in the "Settings" menu in "Nithya Panchangam" App.
 
 ### 2.3) Alarm
+
+![A sample view of Alarm Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/alarm_screenshot.png)
 
 "Nithya Panchangam" App supports addition of calendar time-based Alarms. 
 
@@ -154,6 +160,9 @@ If user clicks "Dismiss" in the notification, then this Alarm is stopped for the
 If user clicks "Snooze" in the notification, then this Alarm will fire again in 10 mins.
 
 ### Reminder
+
+![A sample view of Reminder Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/reminder_screenshot.png)
+
 "Nithya Panchangam" App supports festival or event-based Reminders. 
 
 Upon enablements of the Reminder, a notification shall pop-up at the stipulated time of the Reminder, on the occurrence of the festival or event.
@@ -177,11 +186,16 @@ If user clicks "Snooze" in the notification, then this Reminder will fire again 
 
 ### Stopwatch
 
+![A sample view of Stopwatch Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/stopwatch_screenshot.png)
+
 - Regular stopwatch that supports "Start", "Pause" and "Stop" functionalities.
 
 - Running time is shown in MM:SS:MIS format (MM - Minutes, SS: Seconds, MIS: Milliseconds)
 
 ### Calendar
+
+![A sample view of Calendar view in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/calendar_screenshot.png)
+![](https://github.com/gkmhcreations/gkmhc/blob/main/calendar_details_screenshot.png)
 
 - "Nithya Panchangam" App supports a monthly calendar view that superimposes "Dhina Ankham" & "Dhina Vishesham" images over a Gregorian monthly calendar. Each cell in the calendar represents a date. A pop-up is shown with minimal Vedic panchangam details when user clicks on a particular date.
 
@@ -193,12 +207,16 @@ Note: "Dhina Ankham" represents the calendar date as per the Vedic Panchangam. "
 
 ### Location Selection
 
+![A sample view of Location selection view in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/location_selection_screenshot.png)
+
 User can click on the "location" field in "Panchangam" tab to change the location as per the user's choice.
 
 Note: Panchangam calculations have heavy dependency on the location, longitude, latitude, Sunrise & Sunset timings.
 
 ***
 ## 3. Settings
+
+![A sample view of Settings view in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/settings_screenshot.png)
 
 "Nithya Panchangam" App supports configuration of the following settings:
 
