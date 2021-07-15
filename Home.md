@@ -63,7 +63,7 @@ It can be one of the following:
 
 **Paksham** - Represents a fortnight as per Vedic calendar. For more details, refer [paksham details](https://en.wikipedia.org/wiki/Hindu_calendar#Paksha)
 
-**Thithi** - Represents a lunar day as per Vedic calendar.For more details, refer [Thithi details (https://en.wikipedia.org/wiki/Tithi)
+**Thithi** - Represents a lunar day as per Vedic calendar.For more details, refer [Thithi details] (https://en.wikipedia.org/wiki/Tithi)
 
 **Vaasaram** - Represents a weekday as per Vedica calendar. For more details, refer [Vaasaram details](https://en.wikipedia.org/wiki/Hindu_calendar#Weekday/V%C4%81sara)
 
