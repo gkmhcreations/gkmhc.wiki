@@ -87,8 +87,12 @@ For more details, refer [Nakshatram details](https://en.wikipedia.org/wiki/List_
 **Lagnam** - One's Ascendant, or Lagna, is the degree of the Raasi (or sign) and nakshatra (or constellation) specifically the nakshatra pada (also known as the division of a constellation into 4 different parts) which is rising on the eastern horizon at the time of one's birth. In this case, at a moment in the calendar day. For more details, refer [Lagnam details](https://en.wikipedia.org/wiki/Lagna)
 Note: A more detailed lagnam tabular view can be seen when this row is clicked.
 
+![](https://github.com/gkmhcreations/gkmhc/blob/main/lagnam_screenshot.png)
+
 **Horai** - Represents 1/24th part of the day indicating good or bad muhurta.
 Note: A more detailed Horai tabular view can be seen when this row is clicked.
+
+![](https://github.com/gkmhcreations/gkmhc/blob/main/horai_screenshot.png)
 
 **Yogam** - Represents longitude & latitude information. For more details, refer [Yogam details](https://en.wikipedia.org/wiki/Hindu_calendar#Yoga)
 
@@ -108,7 +112,7 @@ Note: A more detailed Horai tabular view can be seen when this row is clicked.
 
 ### 2.2) Sankalpam
 
-![A sample view of Sankalpam Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/sankalpam_screenshot.png)
+![A sample view of Sankalpam Tab in "Nithya Panchangam" App.](https://github.com/gkmhcreations/gkmhc/blob/main/sankalpam_sanskrit_screenshot.png)
 
 Every act needs to start with a intent, resolve and good will. This is nicely reflected in Vedic scriptures in the form of a "Sankalpam". For more details, refer [Sankalpam meaning](https://en.wikipedia.org/wiki/Sankalpa)
 
