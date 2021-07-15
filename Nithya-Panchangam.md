@@ -177,19 +177,19 @@ If user clicks "Snooze" in the notification, then this Reminder will fire again 
 
 ### Stopwatch
 
-Regular stopwatch that supports "Start", "Pause" and "Stop" functionalities.
+- Regular stopwatch that supports "Start", "Pause" and "Stop" functionalities.
 
-Running time is shown in MM:SS:MIS format (MM - Minutes, SS: Seconds, MIS: Milliseconds)
+- Running time is shown in MM:SS:MIS format (MM - Minutes, SS: Seconds, MIS: Milliseconds)
 
 ### Calendar
 
-"Nithya Panchangam" App supports a monthly calendar view that superimposes "Dhina Ankham" & "Dhina Vishesham" images over a Gregorian monthly calendar. Each cell in the calendar represents a date. A pop-up is shown with minimal Vedic panchangam details when user clicks on a particular date.
+- "Nithya Panchangam" App supports a monthly calendar view that superimposes "Dhina Ankham" & "Dhina Vishesham" images over a Gregorian monthly calendar. Each cell in the calendar represents a date. A pop-up is shown with minimal Vedic panchangam details when user clicks on a particular date.
 
 Note: "Dhina Ankham" represents the calendar date as per the Vedic Panchangam. "Dhina Vishesham" displays an image that represents the event (or) function as per Vedic Panchangam.
 
-User has options to change year, month or date using the "left" or "right" navigation controls.
+- User has options to change year, month or date using the "left" or "right" navigation controls.
 
-User also has option to pop-up a "year change" dialog that allows changing only year within a 200-year timeperiod.
+- User also has option to pop-up a "year change" dialog that allows changing only year within a 200-year timeperiod.
 
 ### Location Selection
 
