@@ -1,5 +1,5 @@
-# Welcome to Nithya Panchangam!
-
+![](https://github.com/gkmhcreations/gkmhc/blob/main/ic_launcher_round.png)
+# Welcome to Nithya Panchangam! 
 ***
 
 ## Table of Contents
