@@ -114,7 +114,7 @@ For all auspicious functions, festivals, celebrations, etc, "Shubha" sankalpam i
 
 Note: This is a default setting in "Nithya Panchangam" App. This can be changed in the "Settings" menu.
 
-> **Shrartham**
+> **Shrardham**
 
 For all pithru karyams or any other not so auspicious activities etc, "Shratha" sankalpam is done before starting the act. 
 
@@ -206,7 +206,7 @@ Note: Panchangam calculations have heavy dependency on the location, longitude, 
 
 ### Sankalpam Options
 
-"Nithya Panchangam" App supports two sankalpam types - Shubham, Shrartham
+"Nithya Panchangam" App supports two sankalpam types - Shubham, Shrardham
 
 ### Location Selection
 
