@@ -4,7 +4,9 @@
 
 ## Table of Contents
 **1. Introduction**
+
 **2. Features**
+
 * Panchangam
 * Sankalpam
 * Alarm
@@ -12,9 +14,13 @@
 * Stopwatch
 * Calendar
 * Location Selection
+
 **3. Settings**
+
 **4. Limitations**
+
 **5. Future Enhancements**
+
 **6. References**
 
 ***
