@@ -108,7 +108,7 @@ Note: A more detailed Horai tabular view can be seen when this row is clicked.
 
 Every act needs to start with a intent, resolve and good will. This is nicely reflected in Vedic scriptures in the form of a "Sankalpam". For more details, refer [Sankalpam meaning](https://en.wikipedia.org/wiki/Sankalpa)
 
-"Nithya Panchangam" App highlights in "RED" color the selected date's panchangam information in the 2nd paragraph of the "Sankalpam" section.
+In the "Sankalpam" tab, "Nithya Panchangam" App highlights in "RED" color, the selected date's panchangam information, in the 2nd paragraph of the "Sankalpam" section.
 
 > **Shubham**
 
