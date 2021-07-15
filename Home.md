@@ -27,7 +27,57 @@ Besides the 5 basic "Panchangam" elements, "Nithya Panchangam" details 17 more e
 ***
 ## 2. Features
 
+"Nithya Panchangam" supports the following features.
+
 ### Panchangam
+
+Dhina Vishesham - 
+
+Samvatsaram - Represents a "year" in Vedic literature.
+
+Ayanam - Represents movement of the Sun on the celestial sphere. It can be either Uttarāyaṇa or Dakshinayana.
+
+Uttarāyaṇa (commonly Uttarayan), is derived from two different Sanskrit words – "uttara" (North) and "ayana" (movement) – thus indicating a semantic of the northward movement of the Sun on the celestial sphere.
+
+Dakshinayana, indicates the southward movement of the Sun on the celestial sphere.
+
+Rithu - 
+
+Maasam - 
+
+Paksham - 
+
+Thithi - 
+
+Vaasaram - 
+
+Raasi - 
+
+Nakshatram - 
+
+Chandrashtama Nakshatram - 
+
+Lagnam - 
+
+Horai - 
+
+Yogam - 
+
+Karanam - 
+
+Amruthathi Yogam - 
+
+Sunrise Time - 
+
+Sunset Time -
+
+Shubha Kaalam - 
+
+Raahu Kaalam - 
+
+Yamagandam - 
+
+Kuligai - 
 
 ### Sankalpam
 
