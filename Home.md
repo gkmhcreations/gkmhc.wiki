@@ -24,6 +24,7 @@
 These are Tithi, Nakshatra, Yoga, Karana and Vasaram.
 Besides the 5 basic "Panchangam" elements, "Nithya Panchangam" details 17 more elements for a given Calendar day.
 
+For more details, refer [5 elements of Panchangam](https://en.wikipedia.org/wiki/Hindu_calendar#Five_limbs_of_time)
 ***
 ## 2. Features
 
@@ -45,20 +46,34 @@ Dakshinayana, indicates the southward movement of the Sun on the celestial spher
 
 It can be one of the following:
 
-Vasantha (Spring)
-Greeshma (Summer)
-Varsha (Rain)
-Sharadh (Automn)
-Hemantha (Early Winter)
-Shishira (Winter)
+- Vasantha (Spring)
 
-**Maasam** - 
+- Greeshma (Summer)
 
-**Paksham** - 
+- Varsha (Rain)
 
-**Thithi** - 
+- Sharadh (Automn)
 
-**Vaasaram** - 
+- Hemantha (Early Winter)
+
+- Shishira (Winter)
+
+
+**Maasam** - Represents a "month" as per Vedic calendar.
+
+For more details, refer [solar month names](https://en.wikipedia.org/wiki/Hindu_calendar#Solar_month_names)
+
+**Paksham** - Represents a fortnight as per Vedic calendar.
+
+For more details, refer [paksham details](https://en.wikipedia.org/wiki/Hindu_calendar#Paksha)
+
+**Thithi** - Represents a lunar day as per Vedic calendar.
+
+For more details, refer [Thithi details](https://en.wikipedia.org/wiki/Hindu_calendar#Day)
+
+**Vaasaram** - Represents a weekday as per Vedica calendar.
+
+For more details, refer [Vaasaram details](https://en.wikipedia.org/wiki/Hindu_calendar#Weekday/V%C4%81sara)
 
 **Raasi** - 
 
