@@ -219,8 +219,9 @@ Note: Panchangam calculations have heavy dependency on the location, longitude, 
 ***
 ## 4. Limitations
 
-"Nithya Panchangam" App supports "Drik Panchangam" or "Thirukanidham" ONLY. 
-This App also supports only limited cities, towns, countries, continents and does not completely take care of day-light savings adjustments.
+- "Nithya Panchangam" App currently supports "Drik Panchangam" or "Thirukanidham" ONLY. 
+- This App supports only limited cities, towns, countries, continents
+- This App does not completely take care of day-light savings adjustments.
 
 ***
 ## 5. Future Enhancements
