@@ -175,24 +175,52 @@ If user clicks "Snooze" in the notification, then this Reminder will fire again 
 
 ### Stopwatch
 
+Regular stopwatch that supports "Start", "Pause" and "Stop" functionalities.
+
+Running time is shown in MM:SS:MIS format (MM - Minutes, SS: Seconds, MIS: Milliseconds)
+
 ### Calendar
 
+"Nithya Panchangam" App supports a monthly calendar view that superimposes "Dhina Ankham" & "Dhina Vishesham" images over a Gregorian monthly calendar. Each cell in the calendar represents a date. A pop-up is shown with minimal Vedic panchangam details when user clicks on a particular date.
+
+Note: "Dhina Ankham" represents the calendar date as per the Vedic Panchangam. "Dhina Vishesham" displays an image that represents the event (or) function as per Vedic Panchangam.
+
+User has options to change year, month or date using the "left" or "right" navigation controls.
+
+User also has option to pop-up a "year change" dialog that allows changing only year within a 200-year timeperiod.
+
 ### Location Selection
+
+User can click on the "location" field in "Panchangam" tab to change the location as per the user's choice.
+
+Note: Panchangam calculations have heavy dependency on the location, longitude, latitude, Sunrise & Sunset timings.
 
 ***
 ## 3. Settings
 
+"Nithya Panchangam" App supports configuration of the following settings:
+
 ### Localization
+
+"Nithya Panchangam" App supports three display languages - Tamil, Sanskrit & English.
 
 ### Sankalpam Options
 
+"Nithya Panchangam" App supports two sankalpam types - Shubham, Shrartham
+
 ### Location Selection
 
+"Nithya Panchangam" App supports two ways to configure location - "Manual" or "GPS-based".
 
+> **Manual** - User can click on the "location" field in "Panchangam" tab to change the location as per the user's choice. This is explained in "Location Selection" section above.
 
+> **GPS-based** - When this is configured, location is auto-retrieved based on GPS/Internet settings. Location thus retrieved can be viewed in the "location" field in "Panchangam" tab.
 
 ***
 ## 4. Limitations
+
+"Nithya Panchangam" App supports "Drik Panchangam" or "Thirukanidham" ONLY. 
+This App also supports only limited cities, towns, countries, continents and does not completely take care of day-light savings adjustments.
 
 ***
 ## 5. Future Enhancements
@@ -200,6 +228,8 @@ If user clicks "Snooze" in the notification, then this Reminder will fire again 
 - Options to select different "Vakya" Panchangams
 - Options to select more Indian regional languages
 - Options to play Sankalpam audio along with text highlight.
+- Options to select from a larger range of cities, towns, countries, continents
+- Options to take care of daylight savings
 
 ***
 ## 6. References
