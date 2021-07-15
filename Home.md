@@ -6,16 +6,16 @@
 1. **Introduction**
 2. **Features**
 * Panchangam
-* **Sankalpam**
-* **Alarm**
-* **Reminder**
-* **Stopwatch**
-* **Calendar**
-* **Location Selection**
-3. Settings
-4. Limitations
-5. Future Enhancements
-6. References
+* Sankalpam
+* Alarm
+* Reminder
+* Stopwatch
+* Calendar
+* Location Selection
+3. **Settings**
+4. **Limitations**
+5. **Future Enhancements**
+6. **References**
 
 ***
 ## 1. Introduction
