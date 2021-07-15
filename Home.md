@@ -3,15 +3,15 @@
 ***
 
 ## Table of Contents
-1. Introduction
-2. Features
+1. **Introduction**
+2. **Features**
 * Panchangam
-* Sankalpam
-* Alarm
-* Reminder
-* Stopwatch
-* Calendar
-* Location Selection
+* **Sankalpam**
+* **Alarm**
+* **Reminder**
+* **Stopwatch**
+* **Calendar**
+* **Location Selection**
 3. Settings
 4. Limitations
 5. Future Enhancements
@@ -28,7 +28,7 @@ For more details, refer [5 elements of Panchangam](https://en.wikipedia.org/wiki
 ***
 ## 2. Features
 
-"Nithya Panchangam" supports the following features.
+"Nithya Panchangam" supports the following features as a "tab" in rolling tabular form.
 
 ### Panchangam
 
@@ -77,8 +77,10 @@ For more details, refer [Nakshatram details](https://en.wikipedia.org/wiki/List_
 **Chandrashtama Nakshatram** - In simple terms, Chandrashtamam means a day when the moon is transiting through the eighth house to your own moon sign which is known as Raasi in Vedic Astrology. Though it take roughly two and half days for moon to cross each Raasi, the entire two and half days of moons transition into the eighth sign is considered as Chandrashtamam. The much critical part of these days are only 13 degree 20 minutes duration of moon’s movement, or a specific full star or constellation known as Nakshatram that affects most when it crosses specific star of that eighth Raasi.  It is strongly  recommended to avoid this Chandrashtama days for any important work or other auspicious functions. 
 
 **Lagnam** - One's Ascendant, or Lagna, is the degree of the Raasi (or sign) and nakshatra (or constellation) specifically the nakshatra pada (also known as the division of a constellation into 4 different parts) which is rising on the eastern horizon at the time of one's birth. In this case, at a moment in the calendar day. For more details, refer [Lagnam details](https://en.wikipedia.org/wiki/Lagna)
+Note: A more detailed lagnam tabular view can be seen when this row is clicked.
 
 **Horai** - Represents 1/24th part of the day indicating good or bad muhurta.
+Note: A more detailed Horai tabular view can be seen when this row is clicked.
 
 **Yogam** - Represents longitude & latitude information. For more details, refer [Yogam details](https://en.wikipedia.org/wiki/Hindu_calendar#Yoga)
 
