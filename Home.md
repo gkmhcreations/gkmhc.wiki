@@ -59,25 +59,20 @@ It can be one of the following:
 - Shishira (Winter)
 
 
-**Maasam** - Represents a "month" as per Vedic calendar.
+**Maasam** - Represents a "month" as per Vedic calendar. For more details, refer [solar month names](https://en.wikipedia.org/wiki/Hindu_calendar#Solar_month_names)
 
-For more details, refer [solar month names](https://en.wikipedia.org/wiki/Hindu_calendar#Solar_month_names)
+**Paksham** - Represents a fortnight as per Vedic calendar. For more details, refer [paksham details](https://en.wikipedia.org/wiki/Hindu_calendar#Paksha)
 
-**Paksham** - Represents a fortnight as per Vedic calendar.
+**Thithi** - Represents a lunar day as per Vedic calendar.For more details, refer [Thithi details (https://en.wikipedia.org/wiki/Tithi)
 
-For more details, refer [paksham details](https://en.wikipedia.org/wiki/Hindu_calendar#Paksha)
+**Vaasaram** - Represents a weekday as per Vedica calendar. For more details, refer [Vaasaram details](https://en.wikipedia.org/wiki/Hindu_calendar#Weekday/V%C4%81sara)
 
-**Thithi** - Represents a lunar day as per Vedic calendar.
+**Raasi** - Represents 1/12th part (30 degrees) of the imaginary belt (Nirayana) of 360 degrees in celestial space as per Vedic literature.
 
-For more details, refer [Thithi details](https://en.wikipedia.org/wiki/Hindu_calendar#Day)
+For more details, refer [Raasi details](https://en.m.wikipedia.org/wiki/Hindu_astrology)
 
-**Vaasaram** - Represents a weekday as per Vedica calendar.
-
-For more details, refer [Vaasaram details](https://en.wikipedia.org/wiki/Hindu_calendar#Weekday/V%C4%81sara)
-
-**Raasi** - 
-
-**Nakshatram** - 
+**Nakshatram** - Represents 1/27th part (13 degrees 20') of the imaginary belt (Nirayana) of 360 degrees in celestial space as per Vedic literature.
+For more details, refer [Nakshatram details](https://en.wikipedia.org/wiki/List_of_Nakshatras)
 
 **Chandrashtama Nakshatram** - 
 
