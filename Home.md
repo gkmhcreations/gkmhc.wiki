@@ -31,53 +31,62 @@ Besides the 5 basic "Panchangam" elements, "Nithya Panchangam" details 17 more e
 
 ### Panchangam
 
-Dhina Vishesham - 
+**Dhina Vishesham** - Indicates the event (or) festival (or) function for a given calendar day.
 
-Samvatsaram - Represents a "year" in Vedic literature.
+**Samvatsaram** - Represents a "year" in Vedic literature.
 
-Ayanam - Represents movement of the Sun on the celestial sphere. It can be either Uttarāyaṇa or Dakshinayana.
+**Ayanam** - Represents movement of the Sun on the celestial sphere. It can be either Uttarāyaṇa or Dakshinayana.
 
 Uttarāyaṇa (commonly Uttarayan), is derived from two different Sanskrit words – "uttara" (North) and "ayana" (movement) – thus indicating a semantic of the northward movement of the Sun on the celestial sphere.
 
 Dakshinayana, indicates the southward movement of the Sun on the celestial sphere.
 
-Rithu - 
+**Rithu** - Represents a "season" as per Vedic literature.
 
-Maasam - 
+It can be one of the following:
 
-Paksham - 
+Vasantha (Spring)
+Greeshma (Summer)
+Varsha (Rain)
+Sharadh (Automn)
+Hemantha (Early Winter)
+Shishira (Winter)
 
-Thithi - 
+**Maasam** - 
 
-Vaasaram - 
+**Paksham** - 
 
-Raasi - 
+**Thithi** - 
 
-Nakshatram - 
+**Vaasaram** - 
 
-Chandrashtama Nakshatram - 
+**Raasi** - 
 
-Lagnam - 
+**Nakshatram** - 
 
-Horai - 
+**Chandrashtama Nakshatram** - 
 
-Yogam - 
+**Lagnam** - 
 
-Karanam - 
+**Horai** - 
 
-Amruthathi Yogam - 
+**Yogam** - 
 
-Sunrise Time - 
+**Karanam** - 
 
-Sunset Time -
+**Amruthathi Yogam** - 
 
-Shubha Kaalam - 
+**Sunrise Time** - 
 
-Raahu Kaalam - 
+**Sunset Time** -
 
-Yamagandam - 
+**Shubha Kaalam** - 
 
-Kuligai - 
+**Raahu Kaalam** - 
+
+**Yamagandam** - 
+
+**Kuligai** - 
 
 ### Sankalpam
 
