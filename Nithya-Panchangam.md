@@ -252,22 +252,24 @@ Note: This requires user permissions.
 ***
 ## 4. Limitations
 
-- "Nithya Panchangam" App currently supports "Drik Panchangam" or "Thirukanidham" ONLY. 
+- "Nithya Panchangam" App currently supports "Drik Panchangam" and "Vakyam" ONLY. 
 - This App supports only limited cities, towns, countries, continents
-- This App does not completely take care of day-light savings adjustments.
 
 ***
-## 5. Future Enhancements
+## 5. Privacy Policy
 
-- Option to select different "Vakya" Panchangam(s)
+This App DOES NOT store any user-specific privacy information in the device where it runs.
+
+***
+## 6. Future Enhancements
+
 - Option to select more Indian regional languages
 - Option to play Sankalpam audio along with text highlight.
 - Option to select from a larger range of cities, towns, countries, continents
-- Option to take care of daylight savings
 - Option to integrate with Phone (or) Google calendar
 
 ***
-## 6. References
+## 7. References
 
  - Source for the Drik calculations is referred from Karanam Ramkumar's link below:
  https://fdocuments.in/document/panchangam-calculations.html
